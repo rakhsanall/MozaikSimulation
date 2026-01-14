@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\student\\Desktop\\MozaikMPA101\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\areas\\admin\\views\\position\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\areas\\admin\\views\\position\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\areas\\admin\\controllers\\positioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\areas\\admin\\controllers\\positioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\areas\\admin\\views\\position\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\areas\\admin\\views\\position\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\areas\\admin\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\areas\\admin\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\viewmodels\\position\\positionupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\viewmodels\\position\\positionupdatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\views\\team\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\views\\team\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\viewmodels\\auth\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\viewmodels\\auth\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Migrations\\20260114075841_Employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MozaikMPA101\\Migrations\\20260114075841_Employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|c:\\users\\student\\desktop\\mozaikmpa101\\mozaikmpa101\\viewmodels\\auth\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{701649F4-FA62-4A95-88BF-7E57DEA5B478}|MozaikMPA101\\MozaikMPA101.csproj|solutionrelative:mozaikmpa101\\viewmodels\\auth\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 281,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Areas\\Admin\\Views\\Position\\Update.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Areas\\Admin\\Views\\Position\\Update.cshtml*",
+              "RelativeToolTip": "MozaikMPA101\\Areas\\Admin\\Views\\Position\\Update.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T09:22:37.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "MozaikMPA101\\Areas\\Admin\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T09:22:20.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PositionController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "RelativeToolTip": "MozaikMPA101\\Areas\\Admin\\Controllers\\PositionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:12:41.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PositionUpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\ViewModels\\Position\\PositionUpdateVM.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\ViewModels\\Position\\PositionUpdateVM.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\ViewModels\\Position\\PositionUpdateVM.cs",
+              "RelativeToolTip": "MozaikMPA101\\ViewModels\\Position\\PositionUpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T09:12:08.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "RelativeToolTip": "MozaikMPA101\\Areas\\Admin\\Views\\Position\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T09:10:26.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MozaikMPA101\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:56:13.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\ViewModels\\Auth\\LoginVM.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\ViewModels\\Auth\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\ViewModels\\Auth\\LoginVM.cs",
+              "RelativeToolTip": "MozaikMPA101\\ViewModels\\Auth\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T08:02:24.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260114075841_Employees.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Migrations\\20260114075841_Employees.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Migrations\\20260114075841_Employees.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Migrations\\20260114075841_Employees.cs",
+              "RelativeToolTip": "MozaikMPA101\\Migrations\\20260114075841_Employees.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:58:42.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Models\\Employee.cs",
+              "RelativeToolTip": "MozaikMPA101\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:54:11.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmployeeConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Configurations\\EmployeeConfiguration.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeToolTip": "MozaikMPA101\\Configurations\\EmployeeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:24:55.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MozaikMPA101\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:26:31.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "MozaikMPA101\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T06:23:51.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "MozaikMPA101\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T06:23:54.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Models\\AppUser.cs",
+              "RelativeToolTip": "MozaikMPA101\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:16:21.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Views\\Team\\Index.cshtml",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Views\\Team\\Index.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Views\\Team\\Index.cshtml",
+              "RelativeToolTip": "MozaikMPA101\\Views\\Team\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T08:15:30.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Models\\Position.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Models\\Position.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Models\\Position.cs",
+              "RelativeToolTip": "MozaikMPA101\\Models\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T07:27:16.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Program.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Program.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Program.cs",
+              "RelativeToolTip": "MozaikMPA101\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:19:47.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MozaikMPA101\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-14T08:15:47.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "MozaikMPA101\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:15:49.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\ViewModels\\Auth\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "MozaikMPA101\\ViewModels\\Auth\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\student\\Desktop\\MozaikMPA101\\MozaikMPA101\\ViewModels\\Auth\\RegisterVM.cs",
+              "RelativeToolTip": "MozaikMPA101\\ViewModels\\Auth\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T06:25:02.624Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

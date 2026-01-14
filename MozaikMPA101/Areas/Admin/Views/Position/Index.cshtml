@@ -1,0 +1,35 @@
+﻿
+@model List<Position>
+<div class="container">
+
+   <button class="alert-success">Create</button>
+	<div class="row">
+
+
+        <table class="table">
+            <thead class="thead-dark">
+                <tr>
+                    <th scope="col">Id</th>
+                    <th scope="col">Name</th>
+                    <th scope="col">Actions</th>
+                
+                </tr>
+            </thead>
+            <tbody>
+                @foreach(var item in Model)
+                {
+                    <tr>
+                        <th scope="row">@item.Id</th>
+                        <td>@item.Name</td>
+                        <td>
+                              <a asp-action="Update" asp-route-id=@item.Id asp-controller="Position">Update</a>
+                        </td>
+                      
+                    </tr>
+                }
+            
+               
+            </tbody>
+        </table>
+	</div>
+</div>

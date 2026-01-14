@@ -1,0 +1,28 @@
+﻿@using MozaikMPA101.ViewModels.Employee
+@model EmployeeCreateVM
+<form enctype="multipart/form-data" method="Post" asp-action="Create" asp-controller="Employee">
+    <div asp-validation-summary="All"></div>
+    <div class="form-group">
+        <label asp-for=Name></label>
+        <input asp-for=Name type="text" class="form-control" >
+       
+    </div>
+    <div class="form-group">
+        <label asp-for=Image></label>
+        <input asp-for=Image class="form-control">
+
+    </div>
+    <div class="form-group">
+      
+            <label asp-for="PositionId">Example select</label>
+            <select class="form-control" asp-for="PositionId">
+            @foreach (Position item in ViewBag.Positions)
+            {
+                <option value="@item.Id">@item.Name</option>
+            }
+            </select>
+        
+      
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
